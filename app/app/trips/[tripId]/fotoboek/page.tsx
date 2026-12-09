@@ -66,8 +66,8 @@ export default async function TripPhotoBookPage({ params }: { params: Promise<{ 
         <p className="eyebrow blue">{journey.trip.title}</p>
         <h1>Fotoboek</h1>
         <p className="journal-intro">
-          Exporteer eerst een vendor-neutraal bronpakket (ZIP) voor Pixum, of stel optioneel een Prodigi Studio-concept
-          samen. Live fulfilment alleen met expliciete bevestiging — nooit automatisch.
+          Download per dag afdruk-JPEG’s voor Pixum, of stel optioneel een Prodigi Studio-concept samen.
+          Live fulfilment alleen met expliciete bevestiging — nooit automatisch.
         </p>
         <p className="photo-book-pool-meta">
           {candidates.length} kandidaat{candidates.length === 1 ? "" : "en"}

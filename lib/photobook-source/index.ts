@@ -20,6 +20,15 @@ export type {
   PhotobookSourceValidation,
   PhotobookSourceWarning,
 } from "./types";
+export {
+  PRINT_JPEG_LONG_EDGE,
+  PRINT_JPEG_QUALITY,
+  dayZipFilename,
+  printJpegFilename,
+  renderPrintJpeg,
+  textsZipFilename,
+  withPrintJpegNames,
+} from "./print-jpeg";
 export { softValidatePackage } from "./soft-validate";
 export { validateOriginalsAccessible } from "./validate";
-export { streamPhotobookZip } from "./zip";
+export { streamDayPrintZip, streamTextsZip } from "./zip";
